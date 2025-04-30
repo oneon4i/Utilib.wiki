@@ -5,6 +5,5 @@
 
 
 Источники кода который заимствовался:
-```
+
 [Art ascii](https://github.com/codewithnick/ascii-art)
-```
