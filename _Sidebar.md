@@ -1,2 +1,2 @@
 ##  Ссылки на ресурсы и контакты
-Я в тг https://t.me/vigdesi
+Я в тг >[vigdesi](https://t.me/vigdesi)
