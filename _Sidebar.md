@@ -7,8 +7,5 @@
 
 
 Источники кода который заимствовался:
-
 [Art ascii](https://github.com/codewithnick/ascii-art)
-
-
 [RayLib](https://github.com/raysan5/raylib)
