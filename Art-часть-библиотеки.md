@@ -3,7 +3,7 @@
 ```cpp
 #include "Utilib/Utilib.h"
 ```
-Подключаем заголовочный файл.
+Подключаем заголовочный файл
 #### Шаг номер 2
 ```cpp
 #include "Utilib/Utilib.h"
@@ -23,3 +23,21 @@ int main()
 }
 ```
 Объявляем main функцию 
+#### Шаг номер 4
+```cpp
+#include "Utilib/Utilib.h"
+
+using namespace ascii;
+
+int main()
+{
+    Ascii font = Ascii(boomer);
+    font.print("Hello word");
+}
+```
+4.1 Создаётся объект font класса Ascii
+4.2 У объекта font вызывается метод print
+4.3 Метод принимает строку "Hello world" 
+4.4 Выводит эту строку ASCII-арт шрифтом
+
+
