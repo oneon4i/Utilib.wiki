@@ -8,26 +8,15 @@
 ```cpp
 #include "Utilib/Utilib.h"
 
-using namespace ascii;
-```
-Подключаем пространство имён ascii для art
-#### Шаг номер 3
-```cpp
-#include "Utilib/Utilib.h"
-
-using namespace ascii;
-
 int main()
 {
 
 }
 ```
 Объявляем main функцию 
-#### Шаг номер 4
+#### Шаг номер 3
 ```cpp
 #include "Utilib/Utilib.h"
-
-using namespace ascii;
 
 int main()
 {
