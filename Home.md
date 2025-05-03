@@ -1,7 +1,7 @@
 # Добро пожаловать на Utilib wiki!
 ## Как начать работу?
 ```Cpp
-#include "Utilib/Utilib/Utilib.h"
+#include "Utilib.h"
 
 int main()
 {
