@@ -5,14 +5,14 @@
 
 int main()
 {
-    incalization(false);
+    initialization(false);
 }
 
 ```
 
 ```Cpp
-incalization(false); // отключены логи библиотеки.
-incalization(true); // печатать логи библиотеки.
+initialization(false); // отключены логи библиотеки.
+initialization(true); // печатать логи библиотеки.
 ```
 ```cpp
 Вывод:
