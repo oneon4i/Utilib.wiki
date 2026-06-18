@@ -11,7 +11,7 @@ int main()
 ```
 
 ```Cpp
-initialization(false); // отключены логи библиотеки.
+initialization(false); // отключить логи библиотеки.
 initialization(true); // печатать логи библиотеки.
 ```
 ```cpp
